@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "MedRun Rider",
+    "slug": "medrun-rider",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#1A1A2E" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.medrun.rider",
+      "config": {
+        "googleMapsApiKey": "AIzaSyD8ZMtgGp0XvEhozGMaZnk7T6DiMur0hXo"
+      },
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "MedRun Rider needs your location to show customers where you are.",
+        "NSLocationAlwaysUsageDescription": "MedRun Rider tracks your location during active deliveries."
+      }
+    },
+    "android": {
+      "package": "com.medrun.rider",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "RECEIVE_BOOT_COMPLETED", "VIBRATE"],
+      "config": {
+        "googleMaps": { "apiKey": "AIzaSyD8ZMtgGp0XvEhozGMaZnk7T6DiMur0hXo" }
+      }
+    },
+    "plugins": [
+      ["expo-location", { "locationAlwaysAndWhenInUsePermission": "MedRun Rider needs location access during deliveries." }],
+      ["expo-notifications", { "icon": "./assets/icon.png", "color": "#1A1A2E" }]
+    ]
+  }
+}
